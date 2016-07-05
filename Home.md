@@ -1,3 +1,3 @@
 ##Добро пожаловать в wiki социальной сети!
   
-[Usecase page](https://github.com/psyclr/SocialNetwork/wiki/Usecase)
+[Диаграмма варивнтов использования](https://github.com/psyclr/SocialNetwork/wiki/Usecase)
